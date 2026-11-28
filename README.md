@@ -1,2 +1,1 @@
-# student_project
-Updated description from the main branch
+# Student Project - Main Version
